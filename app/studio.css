@@ -115,7 +115,7 @@ body.ready #app { opacity: 1; }
 
 /* ---------------------------------------------------------------- side panels + overlay scroll */
 .panel { grid-area: panel; position: relative; background: var(--panel); border-top-right-radius: 20px; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
-.props { grid-area: props; position: relative; background: var(--panel); border-top-left-radius: 20px; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+.props { grid-area: props; position: relative; background: var(--panel); border-top-left-radius: 20px; min-height: 0; display: flex; flex-direction: column; overflow: hidden; overflow: clip; }
 .panel > .scrollarea, .props > .scrollarea { flex: 1; min-height: 0; }
 .panel .scrollarea__content { padding: 20px var(--pad) 28px; }
 .props .scrollarea__content { padding: 0 0 20px; }
@@ -192,8 +192,8 @@ select option { background: var(--panel); color: var(--text); }
 .rng:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 3px var(--sunset); }
 .rv { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .toggles { display: flex; flex-direction: column; gap: 4px; margin-top: 4px; }
-.toggle { display: flex; flex-direction: row-reverse; align-items: center; justify-content: space-between; gap: 12px; min-height: 32px; font-size: 12.5px; color: var(--text-2); cursor: pointer; }
-.toggle input { position: absolute; opacity: 0; pointer-events: none; }
+.toggle { position: relative; display: flex; flex-direction: row-reverse; align-items: center; justify-content: space-between; gap: 12px; min-height: 32px; font-size: 12.5px; color: var(--text-2); cursor: pointer; }
+.toggle input { position: absolute; top: 0; right: 0; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
 .toggle .tg { position: relative; width: 36px; height: 20px; border-radius: 10px; background: var(--line-2); transition: background .16s var(--ease); flex: none; }
 .toggle .tg::after { content: ''; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0, 0, 0, .25); transition: transform .16s var(--ease); }
 .toggle input:checked + .tg { background: var(--violet); }
