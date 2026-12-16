@@ -198,6 +198,12 @@ select option { background: var(--panel); color: var(--text); }
 .toggle .tg::after { content: ''; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0, 0, 0, .25); transition: transform .16s var(--ease); }
 .toggle input:checked + .tg { background: var(--violet); }
 .toggle input:checked + .tg::after { transform: translateX(16px); }
+.numwrap input[placeholder]:not([placeholder='']):placeholder-shown { padding-left: 6px; padding-right: 4px; }
+.numwrap input[placeholder]:not([placeholder='']):placeholder-shown + .unit { display: none; }
+.numwrap input::placeholder { font-size: 11px; }
+.toggle input:indeterminate + .tg::after { transform: translateX(8px); }
+.kind-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px var(--pad); background: var(--field); border-bottom: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+.kind-head b { font-weight: 600; color: var(--text); }
 .toggle input:focus-visible + .tg { outline: 2px solid var(--sunset); outline-offset: 2px; }
 
 /* swatches: brand colours on one row, gradients on the next */
