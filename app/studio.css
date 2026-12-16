@@ -170,7 +170,7 @@ body.ready #app { opacity: 1; }
 .chip:hover { border-color: var(--line-2); color: var(--text); }
 .chip.on { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
 .seg { display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); gap: 4px; padding: 4px; border-radius: 18px; background: var(--field); border: 1px solid var(--line); }
-.seg button { height: 28px; min-width: 0; padding: 0 8px; border-radius: 14px; font-size: 12px; font-weight: 500; color: var(--text-2); display: flex; align-items: center; justify-content: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: background .15s var(--ease), color .15s var(--ease); }
+.seg button { height: 28px; min-width: 0; padding: 0 2px; border-radius: 14px; font-size: 12px; font-weight: 500; color: var(--text-2); display: flex; align-items: center; justify-content: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: background .15s var(--ease), color .15s var(--ease); }
 .seg button:hover:not(.on) { color: var(--text); background: var(--hover); }
 .seg button.on { background: var(--accent); color: var(--accent-text); }
 .seg.icons { grid-template-columns: repeat(auto-fit, minmax(40px, 1fr)); }
